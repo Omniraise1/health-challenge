@@ -8,23 +8,12 @@
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
 <style>
 :root {
-  --blue: #3B5BDB;
-  --blue-dark: #2a45b5;
-  --blue-light: #eef1ff;
-  --teal: #20C9C2;
-  --teal-dark: #0ea5a0;
-  --teal-light: #e0faf9;
-  --pink: #E91E8C;
-  --pink-dark: #c01675;
-  --pink-light: #fce8f4;
-  --bg: #f4f6ff;
-  --surface: #ffffff;
-  --surface2: #f8f9ff;
-  --border: rgba(59,91,219,0.1);
-  --border2: rgba(59,91,219,0.22);
-  --text: #1a1f3a;
-  --text2: #5a6080;
-  --text3: #9aa0bf;
+  --blue: #3B5BDB; --blue-dark: #2a45b5; --blue-light: #eef1ff;
+  --teal: #20C9C2; --teal-dark: #0ea5a0; --teal-light: #e0faf9;
+  --pink: #E91E8C; --pink-dark: #c01675; --pink-light: #fce8f4;
+  --bg: #f4f6ff; --surface: #ffffff; --surface2: #f8f9ff;
+  --border: rgba(59,91,219,0.1); --border2: rgba(59,91,219,0.22);
+  --text: #1a1f3a; --text2: #5a6080; --text3: #9aa0bf;
   --shadow-sm: 0 1px 8px rgba(59,91,219,0.07);
   --shadow: 0 2px 16px rgba(59,91,219,0.1);
   --shadow-lg: 0 8px 32px rgba(59,91,219,0.14);
@@ -33,7 +22,6 @@
   --font-body: 'DM Sans', sans-serif;
 }
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-html { scroll-behavior: smooth; }
 body { background: var(--bg); color: var(--text); font-family: var(--font-body); min-height: 100vh; font-size: 15px; line-height: 1.6; overflow-x: hidden; }
 
 header { background: var(--surface); border-bottom: 1px solid var(--border); padding: 13px 28px; display: flex; align-items: center; justify-content: space-between; position: sticky; top: 0; z-index: 100; box-shadow: var(--shadow-sm); }
@@ -49,21 +37,19 @@ header { background: var(--surface); border-bottom: 1px solid var(--border); pad
 .hero-banner::before { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse 60% 80% at 90% 50%, rgba(233,30,140,0.18) 0%, transparent 70%), radial-gradient(ellipse 40% 60% at 10% 80%, rgba(32,201,194,0.2) 0%, transparent 60%); pointer-events: none; }
 .hero-inner { max-width: 680px; margin: 0 auto; position: relative; z-index: 1; }
 .hero-eyebrow { display: inline-flex; align-items: center; gap: 8px; background: rgba(255,255,255,0.15); border: 1px solid rgba(255,255,255,0.25); backdrop-filter: blur(8px); padding: 5px 14px; border-radius: 20px; font-family: var(--font-display); font-size: 11px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: rgba(255,255,255,0.9); margin-bottom: 18px; }
-.hero-tagline { font-family: var(--font-display); font-size: clamp(13px, 2.5vw, 15px); font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(255,255,255,0.6); margin-bottom: 10px; }
-.hero-title { font-family: var(--font-display); font-size: clamp(28px, 7vw, 52px); font-weight: 800; line-height: 1.0; color: #ffffff; margin-bottom: 8px; letter-spacing: -0.01em; }
+.hero-tagline { font-family: var(--font-display); font-size: clamp(13px,2.5vw,15px); font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(255,255,255,0.6); margin-bottom: 10px; }
+.hero-title { font-family: var(--font-display); font-size: clamp(28px,7vw,52px); font-weight: 800; line-height: 1.0; color: #fff; margin-bottom: 8px; }
 .hero-title .pink { color: #ff6ec7; }
 .hero-desc { font-size: 14px; color: rgba(255,255,255,0.72); max-width: 500px; line-height: 1.75; margin-bottom: 10px; }
 .challenge-period { display: inline-flex; align-items: center; gap: 6px; background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.2); padding: 5px 14px; border-radius: 20px; font-family: var(--font-display); font-size: 11px; font-weight: 700; letter-spacing: 0.06em; color: rgba(255,255,255,0.8); margin-bottom: 24px; }
-.stat-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.stat-row { display: grid; grid-template-columns: repeat(3,1fr); gap: 10px; }
 .stat-pill { background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.2); backdrop-filter: blur(8px); border-radius: var(--r-lg); padding: 14px 12px; text-align: center; }
-.stat-pill .sv { font-family: var(--font-display); font-size: 26px; font-weight: 800; color: #ffffff; display: block; }
+.stat-pill .sv { font-family: var(--font-display); font-size: 26px; font-weight: 800; color: #fff; display: block; }
 .stat-pill .sl { font-size: 10px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: rgba(255,255,255,0.55); margin-top: 1px; }
-
-/* progress bar */
 .progress-wrap { margin-top: 20px; }
 .progress-label { display: flex; justify-content: space-between; font-size: 11px; color: rgba(255,255,255,0.6); margin-bottom: 6px; font-family: var(--font-display); font-weight: 600; letter-spacing: 0.06em; }
 .progress-track { height: 6px; background: rgba(255,255,255,0.15); border-radius: 3px; overflow: hidden; }
-.progress-fill { height: 100%; background: linear-gradient(90deg, #ff6ec7, #20C9C2); border-radius: 3px; transition: width 0.6s ease; }
+.progress-fill { height: 100%; background: linear-gradient(90deg,#ff6ec7,#20C9C2); border-radius: 3px; transition: width 0.6s ease; }
 
 .tab-bar { background: var(--surface); border-bottom: 1.5px solid var(--border); padding: 0 28px; display: flex; gap: 2px; position: sticky; top: 57px; z-index: 90; box-shadow: var(--shadow-sm); }
 .tab { padding: 12px 18px; font-family: var(--font-display); font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text3); background: transparent; border: none; border-bottom: 2.5px solid transparent; margin-bottom: -1.5px; cursor: pointer; transition: all 0.18s; }
@@ -97,10 +83,10 @@ textarea { height: 72px; resize: vertical; }
 .ac-target { font-size: 11px; margin-top: 6px; color: var(--text3); }
 .ac-target span { font-weight: 600; color: var(--teal-dark); }
 
-.pts-preview-bar { background: linear-gradient(135deg, var(--blue), var(--teal)); border-radius: var(--r-lg); padding: 16px 20px; display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; }
+.pts-preview-bar { background: linear-gradient(135deg,var(--blue),var(--teal)); border-radius: var(--r-lg); padding: 16px 20px; display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; }
 .pts-preview-bar .pp-label { font-size: 12px; color: rgba(255,255,255,0.7); font-weight: 500; }
 .pts-preview-bar .pp-breakdown { font-size: 11px; color: rgba(255,255,255,0.55); margin-top: 2px; }
-.pts-preview-bar .pp-val { font-family: var(--font-display); font-size: 32px; font-weight: 800; color: #ffffff; }
+.pts-preview-bar .pp-val { font-family: var(--font-display); font-size: 32px; font-weight: 800; color: #fff; }
 .pts-preview-bar .pp-unit { font-size: 14px; color: rgba(255,255,255,0.7); }
 
 .upload-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
@@ -113,7 +99,7 @@ textarea { height: 72px; resize: vertical; }
 .upload-box.done p, .upload-box.done .ub-type { color: var(--teal-dark); }
 input[type="file"] { display: none; }
 
-.submit-btn { width: 100%; padding: 15px; background: linear-gradient(135deg, var(--pink), var(--blue)); color: #fff; border: none; border-radius: var(--r-lg); font-family: var(--font-display); font-size: 14px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; cursor: pointer; transition: all 0.2s; box-shadow: 0 4px 18px rgba(233,30,140,0.3); }
+.submit-btn { width: 100%; padding: 15px; background: linear-gradient(135deg,var(--pink),var(--blue)); color: #fff; border: none; border-radius: var(--r-lg); font-family: var(--font-display); font-size: 14px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; cursor: pointer; transition: all 0.2s; box-shadow: 0 4px 18px rgba(233,30,140,0.3); }
 .submit-btn:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(233,30,140,0.4); }
 .submit-btn:active { transform: scale(0.98); }
 .submit-btn:disabled { opacity: 0.5; cursor: not-allowed; transform: none; box-shadow: none; }
@@ -122,7 +108,7 @@ input[type="file"] { display: none; }
 .spinner { width: 14px; height: 14px; border: 2px solid rgba(59,91,219,0.2); border-top-color: var(--blue); border-radius: 50%; animation: spin 0.8s linear infinite; flex-shrink: 0; }
 @keyframes spin { to { transform: rotate(360deg); } }
 
-.toast { position: fixed; bottom: 24px; left: 50%; transform: translateX(-50%) translateY(80px); padding: 12px 24px; border-radius: 24px; font-family: var(--font-display); font-size: 14px; font-weight: 600; transition: transform 0.3s cubic-bezier(0.34,1.56,0.64,1); z-index: 999; white-space: nowrap; background: linear-gradient(135deg, var(--blue), var(--teal)); color: #fff; box-shadow: 0 4px 20px rgba(59,91,219,0.35); }
+.toast { position: fixed; bottom: 24px; left: 50%; transform: translateX(-50%) translateY(80px); padding: 12px 24px; border-radius: 24px; font-family: var(--font-display); font-size: 14px; font-weight: 600; transition: transform 0.3s cubic-bezier(0.34,1.56,0.64,1); z-index: 999; white-space: nowrap; background: linear-gradient(135deg,var(--blue),var(--teal)); color: #fff; box-shadow: 0 4px 20px rgba(59,91,219,0.35); }
 .toast.show { transform: translateX(-50%) translateY(0); }
 .toast.error { background: #e53e3e; box-shadow: 0 4px 20px rgba(229,62,62,0.35); }
 
@@ -130,9 +116,9 @@ input[type="file"] { display: none; }
 .lb-wrap { display: flex; flex-direction: column; gap: 6px; }
 .lb-row { display: grid; grid-template-columns: 44px 1fr 72px 76px 56px; align-items: center; gap: 8px; padding: 12px 14px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--r); transition: all 0.15s; box-shadow: var(--shadow-sm); }
 .lb-row:hover { transform: translateY(-1px); box-shadow: var(--shadow); }
-.lb-row.r1 { border-color: rgba(233,30,140,0.3); background: linear-gradient(135deg, #fff 60%, var(--pink-light)); }
-.lb-row.r2 { border-color: rgba(59,91,219,0.3); background: linear-gradient(135deg, #fff 60%, var(--blue-light)); }
-.lb-row.r3 { border-color: rgba(32,201,194,0.3); background: linear-gradient(135deg, #fff 60%, var(--teal-light)); }
+.lb-row.r1 { border-color: rgba(233,30,140,0.3); background: linear-gradient(135deg,#fff 60%,var(--pink-light)); }
+.lb-row.r2 { border-color: rgba(59,91,219,0.3); background: linear-gradient(135deg,#fff 60%,var(--blue-light)); }
+.lb-row.r3 { border-color: rgba(32,201,194,0.3); background: linear-gradient(135deg,#fff 60%,var(--teal-light)); }
 .lb-row.is-me { border-color: var(--blue); border-width: 1.5px; box-shadow: 0 0 0 3px rgba(59,91,219,0.08); }
 .lb-rank { font-size: 20px; text-align: center; }
 .lb-name { font-weight: 600; font-size: 14px; color: var(--text); }
@@ -140,11 +126,11 @@ input[type="file"] { display: none; }
 .lb-stat { text-align: center; }
 .lb-stat .n { font-family: var(--font-display); font-size: 13px; font-weight: 700; color: var(--text); display: block; }
 .lb-stat .u { font-size: 10px; color: var(--text3); }
-.lb-pts { font-family: var(--font-display); font-size: 20px; font-weight: 800; text-align: right; background: linear-gradient(135deg, var(--blue), var(--teal)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
-.me-tag { display: inline-block; font-size: 10px; font-weight: 700; letter-spacing: 0.06em; background: var(--blue-light); color: var(--blue-dark); padding: 1px 6px; border-radius: 6px; margin-left: 4px; }
+.lb-pts { font-family: var(--font-display); font-size: 20px; font-weight: 800; text-align: right; background: linear-gradient(135deg,var(--blue),var(--teal)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+.me-tag { display: inline-block; font-size: 10px; font-weight: 700; background: var(--blue-light); color: var(--blue-dark); padding: 1px 6px; border-radius: 6px; margin-left: 4px; }
 
-.my-summary { background: linear-gradient(135deg, var(--blue), var(--teal)); border-radius: var(--r-xl); padding: 24px; margin-bottom: 16px; display: grid; grid-template-columns: 1fr 1fr; gap: 16px; position: relative; overflow: hidden; box-shadow: var(--shadow-lg); }
-.my-summary::before { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse 50% 80% at 90% 50%, rgba(233,30,140,0.2) 0%, transparent 60%); pointer-events: none; }
+.my-summary { background: linear-gradient(135deg,var(--blue),var(--teal)); border-radius: var(--r-xl); padding: 24px; margin-bottom: 16px; display: grid; grid-template-columns: 1fr 1fr; gap: 16px; position: relative; overflow: hidden; box-shadow: var(--shadow-lg); }
+.my-summary::before { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse 50% 80% at 90% 50%,rgba(233,30,140,0.2) 0%,transparent 60%); pointer-events: none; }
 .my-summary .ms-item { position: relative; z-index: 1; }
 .my-summary .ms-label { font-size: 11px; color: rgba(255,255,255,0.65); font-weight: 500; margin-bottom: 4px; }
 .my-summary .ms-val { font-family: var(--font-display); font-size: 40px; font-weight: 800; color: #fff; line-height: 1; }
@@ -156,27 +142,26 @@ input[type="file"] { display: none; }
 .chip { font-size: 11px; font-weight: 600; padding: 3px 9px; border-radius: 12px; }
 .chip-blue { background: var(--blue-light); color: var(--blue-dark); }
 .chip-teal { background: var(--teal-light); color: var(--teal-dark); }
-.hi-pts { font-family: var(--font-display); font-size: 24px; font-weight: 800; background: linear-gradient(135deg, var(--blue), var(--teal)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; white-space: nowrap; }
+.hi-pts { font-family: var(--font-display); font-size: 24px; font-weight: 800; background: linear-gradient(135deg,var(--blue),var(--teal)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; white-space: nowrap; }
 
 .empty { text-align: center; padding: 48px 24px; }
 .empty .e-icon { font-size: 40px; margin-bottom: 10px; }
 .empty p { font-size: 14px; color: var(--text3); }
 
-.rules-banner { background: linear-gradient(135deg, var(--pink-light), var(--blue-light)); border: 1px solid rgba(59,91,219,0.15); border-radius: var(--r-xl); padding: 20px; margin-bottom: 12px; }
+.rules-banner { background: linear-gradient(135deg,var(--pink-light),var(--blue-light)); border: 1px solid rgba(59,91,219,0.15); border-radius: var(--r-xl); padding: 20px; margin-bottom: 12px; }
 .rules-title { font-family: var(--font-display); font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--blue-dark); margin-bottom: 12px; }
 .rules-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
 .rule-item { background: rgba(255,255,255,0.75); border-radius: var(--r); padding: 12px; display: flex; align-items: flex-start; gap: 8px; }
 .rule-icon { font-size: 18px; flex-shrink: 0; }
 .rule-text { font-size: 12px; color: var(--text2); line-height: 1.55; }
 .rule-text strong { color: var(--text); font-weight: 600; display: block; margin-bottom: 2px; }
-
-.period-banner { background: linear-gradient(135deg, var(--blue), #6c3ed4); border-radius: var(--r-lg); padding: 18px 20px; margin-bottom: 12px; display: flex; align-items: center; justify-content: space-between; box-shadow: var(--shadow); }
+.period-banner { background: linear-gradient(135deg,var(--blue),#6c3ed4); border-radius: var(--r-lg); padding: 18px 20px; margin-bottom: 12px; display: flex; align-items: center; justify-content: space-between; box-shadow: var(--shadow); }
 .period-banner .pb-label { font-size: 11px; color: rgba(255,255,255,0.65); font-family: var(--font-display); font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 4px; }
 .period-banner .pb-val { font-family: var(--font-display); font-size: 16px; font-weight: 800; color: #fff; }
 .period-banner .pb-days { font-family: var(--font-display); font-size: 28px; font-weight: 800; color: #fff; text-align: right; }
 .period-banner .pb-days-label { font-size: 11px; color: rgba(255,255,255,0.6); text-align: right; }
 
-@media (max-width: 500px) {
+@media (max-width:500px) {
   .hero-banner { padding: 36px 20px 32px; }
   .tab-bar, main { padding-left: 16px; padding-right: 16px; }
   .grid2, .activity-grid, .upload-grid, .rules-grid { grid-template-columns: 1fr; }
@@ -204,15 +189,12 @@ input[type="file"] { display: none; }
     <p class="hero-desc">This initiative is created to encourage healthier daily habits and support employee wellbeing through simple and achievable activities.</p>
     <div class="challenge-period">📅 4 June 2026 — 3 July 2026 · 30 days</div>
     <div class="stat-row">
-      <div class="stat-pill"><span class="sv" id="hdr-peserta">—</span><span class="sl">Participants</span></div>
-      <div class="stat-pill"><span class="sv" id="hdr-submit">—</span><span class="sl">Submissions</span></div>
+      <div class="stat-pill"><span class="sv" id="hdr-participants">—</span><span class="sl">Participants</span></div>
+      <div class="stat-pill"><span class="sv" id="hdr-submissions">—</span><span class="sl">Submissions</span></div>
       <div class="stat-pill"><span class="sv" id="hdr-days-left">—</span><span class="sl">Days left</span></div>
     </div>
     <div class="progress-wrap">
-      <div class="progress-label">
-        <span>Challenge progress</span>
-        <span id="progress-pct">—</span>
-      </div>
+      <div class="progress-label"><span>Challenge progress</span><span id="progress-pct">—</span></div>
       <div class="progress-track"><div class="progress-fill" id="progress-fill" style="width:0%"></div></div>
     </div>
   </div>
@@ -231,7 +213,7 @@ input[type="file"] { display: none; }
 <div class="pane active" id="pane-submit">
   <div id="ai-bar" style="display:none;" class="ai-bar">
     <div class="spinner"></div>
-    <span id="ai-txt">Processing...</span>
+    <span id="ai-txt">Saving your submission...</span>
   </div>
 
   <p class="section-label">Your info</p>
@@ -313,11 +295,15 @@ input[type="file"] { display: none; }
 
 <!-- LEADERBOARD -->
 <div class="pane" id="pane-leaderboard">
+  <div id="lb-loading" class="ai-bar" style="display:none;">
+    <div class="spinner"></div>
+    <span>Loading leaderboard...</span>
+  </div>
   <div class="lb-header">
     <span>#</span><span>Name</span><span style="text-align:center">Steps</span><span style="text-align:center">Water</span><span style="text-align:right">Points</span>
   </div>
   <div class="lb-wrap" id="lb-body">
-    <div class="empty"><div class="e-icon">🏆</div><p>No data yet. Be the first to submit!</p></div>
+    <div class="empty"><div class="e-icon">🏆</div><p>Loading...</p></div>
   </div>
 </div>
 
@@ -350,60 +336,21 @@ input[type="file"] { display: none; }
       <div class="pb-days-label">days remaining</div>
     </div>
   </div>
-
   <div class="rules-banner">
     <div class="rules-title">🏆 Points System</div>
     <div class="rules-grid">
-      <div class="rule-item">
-        <div class="rule-icon">👟</div>
-        <div class="rule-text">
-          <strong>Steps — Max. 3 points</strong>
-          ≥ 10,000 steps = 3 pts<br>
-          ≥ 7,000 steps = 2 pts<br>
-          ≥ 4,000 steps = 1 pt
-        </div>
-      </div>
-      <div class="rule-item">
-        <div class="rule-icon">💧</div>
-        <div class="rule-text">
-          <strong>Water — Max. 2 points</strong>
-          ≥ 2,000 ml = 2 pts<br>
-          ≥ 1,500 ml = 1 pt<br>
-          &lt; 1,500 ml = 0 pts
-        </div>
-      </div>
-      <div class="rule-item">
-        <div class="rule-icon">📸</div>
-        <div class="rule-text">
-          <strong>Proof required</strong>
-          Upload a screenshot of your steps tracker and a photo of your bottle/water tracker with each submission.
-        </div>
-      </div>
-      <div class="rule-item">
-        <div class="rule-icon">📅</div>
-        <div class="rule-text">
-          <strong>Submission window</strong>
-          Submit daily between 4 June and 3 July 2026. Max 5 points per day.
-        </div>
-      </div>
+      <div class="rule-item"><div class="rule-icon">👟</div><div class="rule-text"><strong>Steps — Max. 3 points</strong>≥ 10,000 steps = 3 pts<br>≥ 7,000 steps = 2 pts<br>≥ 4,000 steps = 1 pt</div></div>
+      <div class="rule-item"><div class="rule-icon">💧</div><div class="rule-text"><strong>Water — Max. 2 points</strong>≥ 2,000 ml = 2 pts<br>≥ 1,500 ml = 1 pt<br>< 1,500 ml = 0 pts</div></div>
+      <div class="rule-item"><div class="rule-icon">📸</div><div class="rule-text"><strong>Proof required</strong>Upload a screenshot of your steps tracker and a photo of your bottle/water tracker with each submission.</div></div>
+      <div class="rule-item"><div class="rule-icon">📅</div><div class="rule-text"><strong>Submission window</strong>Submit daily between 4 June and 3 July 2026. Max 5 points per day.</div></div>
     </div>
   </div>
-
   <div class="card">
     <div class="rules-title" style="margin-bottom:10px;">💡 Tips to succeed</div>
     <div style="display:flex;flex-direction:column;gap:8px;">
-      <div class="rule-item">
-        <div class="rule-icon">⏰</div>
-        <div class="rule-text"><strong>Submit every day</strong>Consistency is key. Set a nightly reminder so you never miss a day!</div>
-      </div>
-      <div class="rule-item">
-        <div class="rule-icon">🚶</div>
-        <div class="rule-text"><strong>Steps are easier than you think</strong>Walking to transit, taking the stairs, strolling during lunch — it all counts!</div>
-      </div>
-      <div class="rule-item">
-        <div class="rule-icon">🫙</div>
-        <div class="rule-text"><strong>Carry a tumbler</strong>Keep a 500–750 ml bottle with you. Refill 3–4x and you've hit 2,000 ml easily.</div>
-      </div>
+      <div class="rule-item"><div class="rule-icon">⏰</div><div class="rule-text"><strong>Submit every day</strong>Consistency is key. Set a nightly reminder so you never miss a day!</div></div>
+      <div class="rule-item"><div class="rule-icon">🚶</div><div class="rule-text"><strong>Steps are easier than you think</strong>Walking to transit, taking the stairs, strolling during lunch — it all counts!</div></div>
+      <div class="rule-item"><div class="rule-icon">🫙</div><div class="rule-text"><strong>Carry a tumbler</strong>Keep a 500–750 ml bottle with you. Refill 3–4x and you've hit 2,000 ml easily.</div></div>
     </div>
   </div>
 </div>
@@ -412,41 +359,28 @@ input[type="file"] { display: none; }
 <div class="toast" id="toast"></div>
 
 <script>
-const STORAGE_KEY = 'omniraise_hc_v4';
-const LB_KEY = 'omniraise_lb_v4';
+const SHEET_URL = 'https://script.google.com/macros/s/AKfycbz5kJ9qJbfbEEzWVzNmu9LmcW7ND6538StoWALCcvv89-kwMwWC9qLrUi03edc3sHoa/exec';
 const START = new Date('2026-06-04T00:00:00');
 const END   = new Date('2026-07-03T23:59:59');
-const TOTAL_DAYS = 30;
-
-function loadData() { try { return JSON.parse(localStorage.getItem(STORAGE_KEY)) || { submissions: [] }; } catch { return { submissions: [] }; } }
-function saveData(d) { localStorage.setItem(STORAGE_KEY, JSON.stringify(d)); }
-function loadLB() { try { return JSON.parse(localStorage.getItem(LB_KEY)) || []; } catch { return []; } }
-function saveLB(d) { localStorage.setItem(LB_KEY, JSON.stringify(d)); }
 
 function calcPts(steps, water) {
   steps = parseInt(steps)||0; water = parseInt(water)||0;
-  let s = steps >= 10000 ? 3 : steps >= 7000 ? 2 : steps >= 4000 ? 1 : 0;
-  let w = water >= 2000 ? 2 : water >= 1500 ? 1 : 0;
+  const s = steps >= 10000 ? 3 : steps >= 7000 ? 2 : steps >= 4000 ? 1 : 0;
+  const w = water >= 2000 ? 2 : water >= 1500 ? 1 : 0;
   return { steps: s, water: w, total: s + w };
 }
 
 function getDaysLeft() {
   const now = new Date();
   if (now > END) return 0;
-  if (now < START) return TOTAL_DAYS;
+  if (now < START) return 30;
   return Math.max(0, Math.ceil((END - now) / 86400000));
-}
-
-function getChallengeProgress() {
-  const now = new Date();
-  if (now <= START) return 0;
-  if (now >= END) return 100;
-  return Math.round(((now - START) / (END - START)) * 100);
 }
 
 function initChallengeUI() {
   const left = getDaysLeft();
-  const pct = getChallengeProgress();
+  const now = new Date();
+  const pct = now <= START ? 0 : now >= END ? 100 : Math.round(((now - START) / (END - START)) * 100);
   document.getElementById('hdr-days-left').textContent = left;
   document.getElementById('progress-fill').style.width = pct + '%';
   document.getElementById('progress-pct').textContent = pct + '% complete';
@@ -455,16 +389,14 @@ function initChallengeUI() {
 }
 
 function updatePreview() {
-  const steps = document.getElementById('f-steps').value;
-  const water = document.getElementById('f-water').value;
-  const p = calcPts(steps, water);
+  const p = calcPts(document.getElementById('f-steps').value, document.getElementById('f-water').value);
   document.getElementById('pts-preview').textContent = p.total;
   const parts = [];
-  if (parseInt(steps)) parts.push(`👟 ${p.steps} pts from steps`);
-  if (parseInt(water)) parts.push(`💧 ${p.water} pts from water`);
+  if (parseInt(document.getElementById('f-steps').value)) parts.push('👟 ' + p.steps + ' pts from steps');
+  if (parseInt(document.getElementById('f-water').value)) parts.push('💧 ' + p.water + ' pts from water');
   document.getElementById('pts-breakdown').textContent = parts.length ? parts.join(' · ') : 'Fill in your activity to see estimate';
-  document.getElementById('ac-steps').classList.toggle('active-card', parseInt(steps) > 0);
-  document.getElementById('ac-water').classList.toggle('active-card', parseInt(water) > 0);
+  document.getElementById('ac-steps').classList.toggle('active-card', parseInt(document.getElementById('f-steps').value) > 0);
+  document.getElementById('ac-water').classList.toggle('active-card', parseInt(document.getElementById('f-water').value) > 0);
 }
 
 function handleUpload(input, boxId, lblId) {
@@ -485,18 +417,19 @@ function switchTab(id, el) {
   document.querySelectorAll('.pane').forEach(p => p.classList.remove('active'));
   el.classList.add('active');
   document.getElementById('pane-'+id).classList.add('active');
-  if (id === 'leaderboard') renderLB();
+  if (id === 'leaderboard') loadLeaderboard();
   if (id === 'history') renderHistory();
   if (id === 'rules') initChallengeUI();
 }
 
+// ── SUBMIT → Google Sheets ──
 async function doSubmit() {
   const name = document.getElementById('f-name').value.trim();
   const project = document.getElementById('f-project').value;
   const date = document.getElementById('f-date').value;
   const steps = parseInt(document.getElementById('f-steps').value)||0;
   const water = parseInt(document.getElementById('f-water').value)||0;
-  const note = document.getElementById('f-note').value.trim();
+  const notes = document.getElementById('f-note').value.trim();
 
   if (!name) return showToast('Please enter your name!', true);
   if (!project) return showToast('Please select your project!', true);
@@ -506,101 +439,102 @@ async function doSubmit() {
   if (!steps && !water) return showToast('Please enter steps or water intake!', true);
 
   const btn = document.getElementById('submit-btn');
-  btn.disabled = true; btn.textContent = '⏳ Processing...';
+  btn.disabled = true; btn.textContent = '⏳ Saving...';
   document.getElementById('ai-bar').style.display = 'flex';
-  document.getElementById('ai-txt').textContent = 'Updating leaderboard with AI...';
+  document.getElementById('ai-txt').textContent = 'Saving to Google Sheets...';
 
   const p = calcPts(steps, water);
-  const entry = { name, project, date, steps, water, note, pts: p.total, timestamp: Date.now() };
-  const data = loadData();
-  data.submissions.push(entry);
-  saveData(data);
 
   try {
-    const lb = loadLB();
-    const updatedLB = await updateLBWithAI(lb, entry);
-    saveLB(updatedLB);
-    updateHeaderStats(updatedLB, data.submissions.length);
+    await fetch(SHEET_URL, {
+      method: 'POST',
+      mode: 'no-cors',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ name, project, date, steps, water, notes, pts: p.total })
+    });
+
+    // save to localStorage for "My History" tab
+    const local = JSON.parse(localStorage.getItem('omni_hc_mine') || '[]');
+    local.push({ name, project, date, steps, water, notes, pts: p.total, timestamp: Date.now() });
+    localStorage.setItem('omni_hc_mine', JSON.stringify(local));
+
+    showToast('🎉 +' + p.total + ' points saved!');
+    ['f-steps','f-water','f-note'].forEach(id => document.getElementById(id).value = '');
+    ['box-steps','box-water'].forEach(id => {
+      const b = document.getElementById(id); b.classList.remove('done');
+      b.querySelector('p').textContent = id==='box-steps' ? 'Screenshot from Health App, Garmin, etc.' : 'Photo of bottle/tumbler or water tracker app';
+    });
+    updatePreview();
+    renderHistory();
   } catch(e) {
-    updateLBLocal(entry);
-    renderHeaderStats();
+    showToast('Error saving. Please try again.', true);
   }
 
   document.getElementById('ai-bar').style.display = 'none';
   btn.disabled = false; btn.textContent = '🚀 Submit Today';
-
-  ['f-steps','f-water','f-note'].forEach(id => document.getElementById(id).value = '');
-  ['box-steps','box-water'].forEach(id => {
-    const b = document.getElementById(id);
-    b.classList.remove('done');
-    b.querySelector('p').textContent = id === 'box-steps' ? 'Screenshot from Health App, Garmin, etc.' : 'Photo of bottle/tumbler or water tracker app';
-  });
-  updatePreview();
-  showToast('🎉 +' + p.total + ' points added successfully!');
-  renderHistory();
 }
 
-async function updateLBWithAI(lb, entry) {
-  const res = await fetch('https://api.anthropic.com/v1/messages', {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({
-      model: 'claude-sonnet-4-20250514',
-      max_tokens: 1000,
-      messages: [{
-        role: 'user',
-        content: `You are the leaderboard system for Omniraise Health Challenge. Current leaderboard: ${JSON.stringify(lb)}. New submission: name="${entry.name}", project="${entry.project}", steps=${entry.steps}, waterMl=${entry.water}, pts=${entry.pts}. If name exists (case-insensitive), add to their totals. If new, add entry. Sort by totalPts descending. Return ONLY a JSON array, no text, no backticks. Format: [{"name":string,"project":string,"totalPts":number,"totalSteps":number,"totalWaterMl":number,"submissions":number}]`
-      }]
-    })
-  });
-  const d = await res.json();
-  return JSON.parse(d.content.map(c=>c.text||'').join('').trim().replace(/```json|```/g,'').trim());
-}
-
-function updateLBLocal(entry) {
-  const lb = loadLB();
-  const idx = lb.findIndex(r => r.name.toLowerCase() === entry.name.toLowerCase());
-  if (idx >= 0) {
-    lb[idx].totalPts += entry.pts; lb[idx].totalSteps += entry.steps;
-    lb[idx].totalWaterMl = (lb[idx].totalWaterMl||0) + entry.water;
-    lb[idx].submissions = (lb[idx].submissions||0)+1;
-  } else {
-    lb.push({ name: entry.name, project: entry.project, totalPts: entry.pts, totalSteps: entry.steps, totalWaterMl: entry.water, submissions: 1 });
-  }
-  lb.sort((a,b) => b.totalPts - a.totalPts);
-  saveLB(lb);
-}
-
-function renderLB() {
-  const lb = loadLB();
-  const myName = document.getElementById('f-name').value.trim().toLowerCase();
+// ── LEADERBOARD from Google Sheets ──
+async function loadLeaderboard() {
   const body = document.getElementById('lb-body');
-  if (!lb.length) { body.innerHTML = '<div class="empty"><div class="e-icon">🏆</div><p>No data yet. Be the first to submit!</p></div>'; return; }
-  const medals = ['🥇','🥈','🥉'];
-  body.innerHTML = lb.map((p,i) => {
-    const isMe = p.name.toLowerCase() === myName;
-    const rc = i===0?'r1':i===1?'r2':i===2?'r3':'';
-    const proj = (p.project||'').replace(' Omniraise Indonesia','');
-    const waterL = ((p.totalWaterMl||0)/1000).toFixed(1);
-    return `<div class="lb-row ${rc} ${isMe?'is-me':''}">
-      <div class="lb-rank">${i<3?medals[i]:i+1}</div>
-      <div><div class="lb-name">${p.name}${isMe?'<span class="me-tag">You</span>':''}</div><div class="lb-proj">${proj}</div></div>
-      <div class="lb-stat"><span class="n">${(p.totalSteps/1000).toFixed(1)}k</span><span class="u">steps</span></div>
-      <div class="lb-stat"><span class="n">${waterL}L</span><span class="u">water</span></div>
-      <div class="lb-pts">${p.totalPts}</div>
-    </div>`;
-  }).join('');
-  updateHeaderStats(lb, null);
+  const loading = document.getElementById('lb-loading');
+  loading.style.display = 'flex';
+  body.innerHTML = '';
+
+  try {
+    const res = await fetch(SHEET_URL + '?action=leaderboard');
+    const rows = await res.json();
+
+    // aggregate by name
+    const map = {};
+    rows.forEach(r => {
+      if (!r.Name) return;
+      const key = r.Name.trim().toLowerCase();
+      if (!map[key]) map[key] = { name: r.Name.trim(), project: r.Project||'', totalPts: 0, totalSteps: 0, totalWaterMl: 0, submissions: 0 };
+      map[key].totalPts += parseInt(r.Points)||0;
+      map[key].totalSteps += parseInt(r.Steps)||0;
+      map[key].totalWaterMl += parseInt(r['Water (ml)'])||0;
+      map[key].submissions += 1;
+    });
+
+    const lb = Object.values(map).sort((a,b) => b.totalPts - a.totalPts);
+    const myName = document.getElementById('f-name').value.trim().toLowerCase();
+
+    // update header stats
+    document.getElementById('hdr-participants').textContent = lb.length;
+    document.getElementById('hdr-submissions').textContent = rows.filter(r=>r.Name).length;
+
+    if (!lb.length) { body.innerHTML = '<div class="empty"><div class="e-icon">🏆</div><p>No submissions yet. Be the first!</p></div>'; loading.style.display='none'; return; }
+
+    const medals = ['🥇','🥈','🥉'];
+    body.innerHTML = lb.map((p,i) => {
+      const isMe = p.name.toLowerCase() === myName;
+      const rc = i===0?'r1':i===1?'r2':i===2?'r3':'';
+      const proj = (p.project||'').replace(' Omniraise Indonesia','');
+      const waterL = (p.totalWaterMl/1000).toFixed(1);
+      return `<div class="lb-row ${rc} ${isMe?'is-me':''}">
+        <div class="lb-rank">${i<3?medals[i]:i+1}</div>
+        <div><div class="lb-name">${p.name}${isMe?'<span class="me-tag">You</span>':''}</div><div class="lb-proj">${proj}</div></div>
+        <div class="lb-stat"><span class="n">${(p.totalSteps/1000).toFixed(1)}k</span><span class="u">steps</span></div>
+        <div class="lb-stat"><span class="n">${waterL}L</span><span class="u">water</span></div>
+        <div class="lb-pts">${p.totalPts}</div>
+      </div>`;
+    }).join('');
+  } catch(e) {
+    body.innerHTML = '<div class="empty"><div class="e-icon">⚠️</div><p>Failed to load leaderboard. Please refresh.</p></div>';
+  }
+  loading.style.display = 'none';
 }
 
+// ── MY HISTORY from localStorage ──
 function renderHistory() {
-  const data = loadData();
   const myName = document.getElementById('f-name').value.trim().toLowerCase();
-  const mine = data.submissions.filter(s => s.name.toLowerCase() === myName);
+  const all = JSON.parse(localStorage.getItem('omni_hc_mine') || '[]');
+  const mine = all.filter(s => s.name.toLowerCase() === myName);
   document.getElementById('my-total').textContent = mine.reduce((a,s)=>a+s.pts,0);
   document.getElementById('my-count').textContent = mine.length;
   const list = document.getElementById('history-list');
-  if (!mine.length) { list.innerHTML = '<div class="empty"><div class="e-icon">📋</div><p>No history yet. Submit today to get started!</p></div>'; return; }
+  if (!mine.length) { list.innerHTML = '<div class="empty"><div class="e-icon">📋</div><p>No history yet on this device.</p></div>'; return; }
   const days=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
   const months=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
   list.innerHTML = [...mine].reverse().map(s => {
@@ -617,21 +551,10 @@ function renderHistory() {
   }).join('');
 }
 
-function updateHeaderStats(lb, subs) {
-  if (lb) document.getElementById('hdr-peserta').textContent = lb.length;
-  if (subs !== null) document.getElementById('hdr-submit').textContent = subs;
-}
-function renderHeaderStats() {
-  updateHeaderStats(loadLB(), loadData().submissions.length);
-}
-
 // Init
-const today = new Date();
-const todayStr = today.toISOString().slice(0,10);
-const clampedDate = todayStr < '2026-06-04' ? '2026-06-04' : todayStr > '2026-07-03' ? '2026-07-03' : todayStr;
-document.getElementById('f-date').value = clampedDate;
+const today = new Date().toISOString().slice(0,10);
+document.getElementById('f-date').value = today < '2026-06-04' ? '2026-06-04' : today > '2026-07-03' ? '2026-07-03' : today;
 initChallengeUI();
-renderHeaderStats();
 </script>
 </body>
 </html>
